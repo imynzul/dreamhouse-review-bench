@@ -97,7 +97,8 @@
         "Broker__r": {
             "Broker_Id__c": 5
         },
-        "Status__c": "Closed"
+        "Status__c": "Closed",
+        "Price_Sold__c": 840000
     },
     {
         "Name": "Quiet Retreat",
