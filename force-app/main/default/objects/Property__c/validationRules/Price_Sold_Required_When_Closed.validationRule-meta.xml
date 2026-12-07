@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Price_Sold_Required_When_Closed</fullName>
+    <active>true</active>
+    <description>A closed property must have a sold price.</description>
+    <errorConditionFormula
+    >AND(ISPICKVAL(Status__c, &quot;Closed&quot;), ISBLANK(Price_Sold__c))</errorConditionFormula>
+    <errorDisplayField>Price_Sold__c</errorDisplayField>
+    <errorMessage
+    >Enter the sold price before you set the status to Closed.</errorMessage>
+</ValidationRule>
