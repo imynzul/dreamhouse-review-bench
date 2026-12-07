@@ -108,7 +108,8 @@
             "Tags__c": "contemporary",
             "Description__c": "Lorem ipsum dolor sit amet",
             "Broker__c": "@OliviaGreenRef",
-            "Status__c": "Closed"
+            "Status__c": "Closed",
+            "Price_Sold__c": 835000
         },
         {
             "attributes": {
